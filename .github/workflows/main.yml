@@ -44,6 +44,12 @@ jobs:
           git -C BaseBin/XPF submodule update --init --recursive
           test -f BaseBin/XPF/external/img4lib/libvfs/vfs.h || { echo 'XPF/external/img4lib is missing'; exit 1; }
 
+      - name: Ensure executable bits
+        run: |
+          set -x
+          chmod +x BaseBin/tar Application/Dopamine/Resources/download_bootstraps.sh
+          ls -l BaseBin/tar
+
       - name: Install Procursus
         uses: dhinakg/procursus-action@main
         with:
