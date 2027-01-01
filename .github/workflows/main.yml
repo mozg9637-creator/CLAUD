@@ -37,6 +37,13 @@ jobs:
         with:
             submodules: recursive
 
+      - name: Init nested submodules
+        run: |
+          set -x
+          git submodule update --init --recursive
+          git -C BaseBin/XPF submodule update --init --recursive
+          test -f BaseBin/XPF/external/img4lib/libvfs/vfs.h || { echo 'XPF/external/img4lib is missing'; exit 1; }
+
       - name: Install Procursus
         uses: dhinakg/procursus-action@main
         with:
