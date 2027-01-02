@@ -5825,13 +5825,9 @@
 				kind = branch;
 			};
 		};
-		E128181826BBFAA500D2553B /* XCRemoteSwiftPackageReference "Alderis" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/elihwyma/Alderis";
-			requirement = {
-				branch = "spm-fixes";
-				kind = branch;
-			};
+		E128181826BBFAA500D2553B /* XCLocalSwiftPackageReference "Alderis" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Deps/Alderis;
 		};
 		E13638C82614F53400698D55 /* XCRemoteSwiftPackageReference "Cosmos" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -5857,13 +5853,9 @@
 				minimumVersion = 2.7.1;
 			};
 		};
-		E162DA0427BE78CF00DDD3E4 /* XCRemoteSwiftPackageReference "Alderis" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/elihwyma/Alderis.git";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
+		E162DA0427BE78CF00DDD3E4 /* XCLocalSwiftPackageReference "Alderis" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Deps/Alderis;
 		};
 		E172ACE5279490DF0066933E /* XCRemoteSwiftPackageReference "Down" */ = {
 			isa = XCRemoteSwiftPackageReference;
