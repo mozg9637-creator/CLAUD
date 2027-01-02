@@ -53,6 +53,8 @@ jobs:
       - name: Build OPPADOT Store deb
         run: |
           set -ex
+          brew install ldid
+          which ldid
           cd Packages/oppadot-store
           rm -rf Deps/DepictionKit
           git clone --depth=1 https://github.com/RepositoryStandards/DepictionKit.git Deps/DepictionKit
