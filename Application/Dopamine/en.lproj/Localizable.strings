@@ -127,5 +127,5 @@
 
 // Package Manager selection
 "Status_Title_Select_Package_Managers" = "Select Package Manager(s)";
-"Select_Package_Managers_Install_Message" = "Select Sileo or Zebra normally. Cydia* is experimental and will not be installed until rootless compatibility is verified.";
+"Select_Package_Managers_Install_Message" = "Select Sileo or Zebra.";
 "Continue" = "Continue";

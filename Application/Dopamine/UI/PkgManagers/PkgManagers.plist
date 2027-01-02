@@ -5,34 +5,32 @@
 	<dict>
 		<key>Display Name</key>
 		<string>Sileo</string>
-		<key>Key</key>
-		<string>org.coolstar.SileoStore</string>
 		<key>Icon</key>
 		<string>Sileo</string>
+		<key>Key</key>
+		<string>org.coolstar.SileoStore</string>
 		<key>Package</key>
 		<string>sileo.deb</string>
 	</dict>
 	<dict>
 		<key>Display Name</key>
-		<string>Zebra</string>
-		<key>Key</key>
-		<string>xyz.willy.Zebra</string>
+		<string>OPPADOT Store</string>
 		<key>Icon</key>
-		<string>Zebra</string>
+		<string>OPPADOT</string>
+		<key>Key</key>
+		<string>org.oppadot.store</string>
 		<key>Package</key>
-		<string>zebra.deb</string>
+		<string>oppadot-store.deb</string>
 	</dict>
 	<dict>
 		<key>Display Name</key>
-		<string>Cydia*</string>
-		<key>Key</key>
-		<string>com.saurik.Cydia</string>
+		<string>Zebra</string>
 		<key>Icon</key>
-		<string>Cydia</string>
+		<string>Zebra</string>
+		<key>Key</key>
+		<string>xyz.willy.Zebra</string>
 		<key>Package</key>
-		<string>cydia.deb</string>
-		<key>Experimental</key>
-		<true/>
+		<string>zebra.deb</string>
 	</dict>
 </array>
 </plist>
