@@ -1,0 +1,16 @@
+PODS:
+  - Alderis (1.0)
+
+DEPENDENCIES:
+  - Alderis (from `..`)
+
+EXTERNAL SOURCES:
+  Alderis:
+    :path: ".."
+
+SPEC CHECKSUMS:
+  Alderis: fee53c6d382e034da92be600a8f15300eeaf1152
+
+PODFILE CHECKSUM: ec7a2ee9a64089a4374e61824363ea96330e7a8a
+
+COCOAPODS: 1.9.3
